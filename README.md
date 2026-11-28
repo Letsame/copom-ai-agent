@@ -26,7 +26,7 @@ O projeto usa Python e Google Colab, LangChain com Gemini 3.5 Flash-Lite, Senten
 
 ## Como executar no Google Colab
 
-1. Abra o notebook [PROJETO_K.ipynb](PROJETO_K.ipynb) no Google Colab.
+1. Abra o notebook [PLN_AGENTE_ATAS_COPOM.ipynb](PLN_AGENTE_ATAS_COPOM.ipynb) no Google Colab.
 2. Crie uma chave da API Gemini no Google AI Studio. Na aba **Segredos** do Colab, salve a chave com o nome `GOOGLE_API_KEY` e habilite o acesso para o notebook. [Chaves da API Gemini](https://aistudio.google.com/app/apikey)
 3. Execute as células em ordem, começando pela instalação das dependências. O notebook consulta a API do Banco Central, carrega o modelo de embeddings e prepara o índice FAISS.
 4. Na célula que começa com `from langchain.agents import create_agent`, edite a lista `pedidos` e execute a célula para ver a resposta e a ferramenta escolhida.
